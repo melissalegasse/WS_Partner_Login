@@ -128,7 +128,7 @@ const LoginPage: React.FC = () => {
           <div className="flex items-center justify-between">
             <div className="text-sm">
               <Link to="/register" className="font-medium text-primary-600 hover:text-primary-500">
-                Create an account
+                Register your account
               </Link>
             </div>
             <div className="text-sm">
