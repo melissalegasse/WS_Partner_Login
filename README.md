@@ -1,4 +1,4 @@
-# Oracle Access Manager 12c Password Management System
+# Oracle Access Manager 14c Password Management System
 
 A comprehensive password management application integrated with Oracle Access Manager 12c that enforces password policies with configurable expiration and warning periods.
 
